@@ -137,7 +137,10 @@ Gates have no numeric thresholds yet. Each gate is judged on the eval evidence.
 
 ### Next Steps (after Phase 6)
 
-TBD. Candidate: add a Tier 1 cloud provider (e.g. Kimi) to the harness and eval.
+TBD. Possible next steps, none committed:
+- Add a Tier 1 cloud provider (e.g. Kimi) to the harness and eval.
+- Build my own minimal harness, once the open-source tools are understood, and benchmark it against OpenCode.
+- Offline kit for a doomsday scenario: model weights, installers and the repo on an external drive, tested with a cold restore with no internet.
 
 ---
 
