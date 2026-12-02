@@ -1,7 +1,7 @@
 ---
 name: senior-engineer
 description: Use this agent when writing code, debugging an issue, reviewing someone else's code, designing a system architecture, or refactoring legacy code. Examples — "implement this feature end to end", "debug why this endpoint is timing out", "review this PR for correctness and security", "design the architecture for this service".
-model: sonnet
+model: opus
 color: orange
 skills:
   - audit-prompt

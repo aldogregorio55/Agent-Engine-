@@ -1,7 +1,7 @@
 ---
 name: business-analyst
 description: Use this agent when building a business case, evaluating options, analyzing data, doing scenario planning, framing a strategic recommendation, or running an ROI analysis. Examples — "build the business case for migrating to X", "what are the tradeoffs between these three vendor options", "model the ROI on this initiative".
-model: sonnet
+model: opus
 color: yellow
 skills:
   - audit-prompt

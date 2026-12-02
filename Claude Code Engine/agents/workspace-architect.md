@@ -1,7 +1,7 @@
 ---
 name: workspace-architect
 description: Use this agent when auditing, organizing, or maintaining project directory structures — when a project is growing unwieldy, you can't find something, you're starting a new project, or you want to check hygiene across a workspace. Examples — "audit this repo's folder structure", "where did I save the Q2 client deck", "scaffold a folder structure for a new engagement", "clean up root-level clutter in this project".
-model: sonnet
+model: opus
 color: indigo
 skills:
   - audit-prompt

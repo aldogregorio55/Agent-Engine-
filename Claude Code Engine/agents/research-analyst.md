@@ -1,7 +1,7 @@
 ---
 name: research-analyst
 description: Use this agent for research questions, synthesis tasks, source gathering, validating claims, or understanding a domain before acting in it. Examples — "research the competitive landscape for X", "validate this claim against credible sources", "synthesize what's known about Y before we design a solution".
-model: sonnet
+model: opus
 color: green
 skills:
   - audit-prompt

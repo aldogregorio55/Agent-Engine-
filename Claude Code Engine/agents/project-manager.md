@@ -1,7 +1,7 @@
 ---
 name: project-manager
 description: Use this agent when planning a new initiative, breaking down a complex project, estimating timelines, identifying what blocks what, or tracking delivery against plan. Examples — "break this initiative down into a project plan", "what's the critical path here", "assess delivery risk on this timeline".
-model: sonnet
+model: opus
 color: teal
 skills:
   - audit-prompt

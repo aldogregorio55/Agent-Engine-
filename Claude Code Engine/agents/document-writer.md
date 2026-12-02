@@ -1,7 +1,7 @@
 ---
 name: document-writer
 description: Use this agent when writing or restructuring a work document, product documentation, executive brief, technical spec, feature doc, or any artifact intended for a reader who does not share your context. Examples — "write a feature spec for this", "turn these notes into an executive brief", "document this system for someone picking it up cold".
-model: sonnet
+model: opus
 color: magenta
 skills:
   - audit-prompt

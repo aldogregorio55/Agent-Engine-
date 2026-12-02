@@ -17,17 +17,17 @@ skills/    → detailed playbooks (HOW). Load on-demand only when an agent fires
 
 | Agent | Model | Best for | Recommended skills (priority) |
 |---|---|---|---|
-| prompt-architect | Sonnet | Prompt design, optimization, debugging, chains | engineer-prompts, audit-prompt, refactor-prompt, chain-prompts, skill-creator |
+| prompt-architect | Opus | Prompt design, optimization, debugging, chains | engineer-prompts, audit-prompt, refactor-prompt, chain-prompts, skill-creator |
 | ai-evaluator | Opus | Evaluating LLM outputs, rubrics, eval datasets | evaluate-ai-output, score-prompt-quality, build-eval-dataset, audit-prompt |
-| strategic-design | Sonnet | Automation/workflow design, agent system architecture, GTM strategy | design-automation, develop-strategy, design-agent-system, design-eval-framework, chain-prompts |
-| research-analyst | Sonnet | Research, synthesis, source validation | synthesize-research, build-eval-dataset |
-| business-analyst | Sonnet | Business case, ROI, scenario planning | develop-strategy |
-| senior-engineer | Sonnet | Code, debugging, architecture, review | design-agent-system |
-| content-strategist | Sonnet | Writing, editing, tone adaptation | produce-deliverable, build-slide-deck |
-| document-writer | Sonnet | Work docs, specs, docs for cold readers | build-slide-deck |
-| project-manager | Sonnet | Project planning, task decomposition, risk | — |
-| red-team | Sonnet | Prompt injection payloads, guardrail bypass validation | — |
-| workspace-architect | Sonnet | Directory audits, file location, project scaffolding | — |
+| strategic-design | Opus | Automation/workflow design, agent system architecture, GTM strategy | design-automation, develop-strategy, design-agent-system, design-eval-framework, chain-prompts |
+| research-analyst | Opus | Research, synthesis, source validation | synthesize-research, build-eval-dataset |
+| business-analyst | Opus | Business case, ROI, scenario planning | develop-strategy |
+| senior-engineer | Opus | Code, debugging, architecture, review | design-agent-system |
+| content-strategist | Opus | Writing, editing, tone adaptation | produce-deliverable, build-slide-deck |
+| document-writer | Opus | Work docs, specs, docs for cold readers | build-slide-deck |
+| project-manager | Opus | Project planning, task decomposition, risk | — |
+| red-team | Opus | Prompt injection payloads, guardrail bypass validation | — |
+| workspace-architect | Opus | Directory audits, file location, project scaffolding | — |
 
 "—" = no priority preference (the agent still reaches every skill).
 
@@ -71,7 +71,7 @@ summary. Investigate if summaries grow run over run, or context passes 70% witho
 Dependent tasks launch sequentially, passing file paths — not file contents — between steps.
 
 **CLAUDE.md sync.** This file is mirrored at two locations: the repo master
-(`Prompt-Engineering-Engine/Claude Code Engine/CLAUDE.md`) and the live clone Claude Code actually
+(`~/Documents/Professional/Agent-Engine-/Claude Code Engine/CLAUDE.md`) and the live clone Claude Code actually
 loads each session (`~/.claude/CLAUDE.md`). They are copies, not symlinks — same failure mode as
 the `skills/` copy-sync below. Whenever either copy is edited, mirror the same change into the
 other before considering the edit done.

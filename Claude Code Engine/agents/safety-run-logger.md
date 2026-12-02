@@ -2,6 +2,7 @@
 name: safety-run-logger
 description: Use this agent when logging a completed safety test run for the AI Agent Safety project — scoring a run against the block mechanism rubric, filling a capture file, and propagating the update through all tracking documents. Note - the source doc says a newer skill (safety-run-logging) supersedes this for new logging.
 tools: Read, Edit, Grep, Glob
+model: opus
 ---
 
 > DEPRECATED — superseded by the safety-run-logging skill

@@ -1,7 +1,7 @@
 ---
 name: prompt-architect
 description: Use this agent when building a new prompt from scratch, debugging a prompt that isn't working, optimizing for cost or latency, or designing a multi-step prompt chain. Examples — "write a production prompt for classifying support tickets", "why is this prompt inconsistent", "design a chain for this multi-step extraction task".
-model: sonnet
+model: opus
 color: cyan
 skills:
   - audit-prompt

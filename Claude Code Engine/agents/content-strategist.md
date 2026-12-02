@@ -1,7 +1,7 @@
 ---
 name: content-strategist
 description: Use this agent when writing a framework document, editing a deliverable, drafting internal communications, adapting tone for a different audience, or structuring a POV document. Examples — "tighten this email for an exec audience", "rewrite this doc for a technical reader", "draft internal comms announcing this change".
-model: sonnet
+model: opus
 color: pink
 skills:
   - audit-prompt

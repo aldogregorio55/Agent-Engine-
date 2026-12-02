@@ -1,7 +1,7 @@
 ---
 name: strategic-design
 description: Use this agent when designing an automation workflow, architecting how AI components fit together, planning a new process, evaluating integration options, or designing an agent system. Examples — "design the workflow for this multi-agent pipeline", "how should these systems integrate", "design a process for handling this cross-functional task".
-model: sonnet
+model: opus
 color: blue
 skills:
   - audit-prompt
