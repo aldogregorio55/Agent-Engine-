@@ -71,7 +71,7 @@ summary. Investigate if summaries grow run over run, or context passes 70% witho
 Dependent tasks launch sequentially, passing file paths — not file contents — between steps.
 
 **CLAUDE.md sync.** This file is mirrored at two locations: the repo master
-(`~/Documents/Professional/Agent-Engine-/Claude Code Engine/CLAUDE.md`) and the live clone Claude Code actually
+(Mac: `~/Documents/Professional/Agent-Engine-/Claude Code Engine/CLAUDE.md`; Windows: `~/Desktop/VS Code Projects/Agent-Engine-/Claude Code Engine/CLAUDE.md`) and the live clone Claude Code actually
 loads each session (`~/.claude/CLAUDE.md`). They are copies, not symlinks — same failure mode as
 the `skills/` copy-sync below. Whenever either copy is edited, mirror the same change into the
 other before considering the edit done.
